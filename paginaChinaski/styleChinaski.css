@@ -1,0 +1,46 @@
+
+
+body{
+    background-color: rgb(253, 225, 173);
+    margin: 50px 10% 50px 10%; 
+}
+
+header{
+    background-color: orange;
+    color: white;
+    text-align: center;
+    padding: 0.5px;
+    margin-bottom: 20px;
+}
+
+#libro{
+    color: white;
+    text-align: center;
+    background-color: black;
+    padding: 5px;
+    width: 500px;
+    margin-left: 32.5%;    
+}
+
+
+
+#parrafo1{
+    background-color: rgb(231, 150, 0);
+    padding: 5px;
+    text-align: center;
+    margin: 20px;
+}
+
+#parrafo2{
+    background-color: rgb(197, 128, 0);
+    padding: 5px;
+    text-align: center;
+    margin: 20px;
+}
+
+.parrafo3{
+    background-color: rgb(180, 118, 1);
+    padding: 5px;
+    text-align: center;
+    margin : 20px;
+}

@@ -1,0 +1,38 @@
+.hero{
+    padding-top: 70px;
+    padding-bottom: 70px;
+
+    background-color: rgb(31, 122, 140);
+    background-image: url(https://images.photowall.com/interiors/77076/landscape/wallpaper/room111.jpg?w=2000&q=80);
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: normal; 
+    margin-top: 20px;
+}
+
+#title1{
+    color: white;
+    font-size: 100px;
+    text-align: center;
+    font-family: "Oswald", sans-serif;
+}
+
+#greenTea{
+    padding-top: 70px;
+    padding-bottom: 70px;
+
+    background-color: rgb(200, 214, 175);
+    background-image: url(https://www.hdwallpapers.in/download/green_trees_hills_plantations_4k_hd_nature-HD.jpg);
+    background-size: cover;
+    background-position: center;
+
+    margin-top: 20px;
+}
+
+#title2{
+    color: white;
+    font-size: 100PX;
+    text-align: center;
+    font-family: "Cookie", cursive;
+}
+
